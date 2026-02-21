@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Harsha Vardhan | Student Profile</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(0,0,0,0.4);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        nav {
+            text-align: center;
+            background: rgba(0,0,0,0.6);
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.1);
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0,0,0,0.6);
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>HARSHAVARDHAN</h1>
+    <p>B.Tech Computer Science & Engineering</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#details">Student Details</a>
+    <a href="#assignment">Assignment</a>
+</nav>
+
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am a B.Tech student in Computer Science and Engineering at 
+            GITAM Deemed to be University. I am passionate about programming,
+            web development, and artificial intelligence.
+        </p>
+        <p>
+            My goal is to become a successful software engineer and contribute
+            to innovative technology solutions.
+        </p>
+    </div>
+</section>
+
+<section id="details">
+    <div class="card">
+        <h2>Student Details</h2>
+        <p><strong>Name:</strong> Harsha Vardhan</p>
+        <p><strong>PIN:</strong> VU22CSEN0500293</p>
+        <p><strong>University:</strong> GITAM Deemed to be University</p>
+        <p><strong>Department:</strong> Computer Science and Engineering</p>
+        <p><strong>Course:</strong> IT Productivity Tools (CSEN1001)</p>
+    </div>
+</section>
+
+<section id="assignment">
+    <div class="card">
+        <h2>Google Website Creation Assignment</h2>
+        <p>
+            This website is created as part of the IT Productivity Tools 
+            (CSEN1001) course assignment.
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Harsha Vardhan | GITAM University
+</footer>
+
+</body>
+</html>
